@@ -19,7 +19,7 @@
             "open_issues": 4,
             "owner": "juice-shop",
             "repo": "juice-shop",
-            "stars": 14501,
+            "stars": 14507,
             "topics": [
               "24pullrequests",
               "application-security",
@@ -55,7 +55,7 @@
             "open_issues": 40,
             "owner": "WebGoat",
             "repo": "WebGoat",
-            "stars": 9490,
+            "stars": 9493,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -147,7 +147,7 @@
             "open_issues": 1,
             "owner": "webpwnized",
             "repo": "mutillidae",
-            "stars": 1535,
+            "stars": 1536,
             "topics": [
               "10",
               "application",
@@ -201,7 +201,7 @@
             "open_issues": 16,
             "owner": "appsecco",
             "repo": "dvna",
-            "stars": 782,
+            "stars": 783,
             "topics": [
               "dvna",
               "hack",
@@ -550,6 +550,7 @@
             "stars": 30,
             "topics": [
               "agent-security",
+              "agentic-ai",
               "ai-security",
               "ctf",
               "cybersecurity",
@@ -563,7 +564,8 @@
               "prompt-injection",
               "rag",
               "red-team",
-              "vulnerable-app"
+              "vulnerable-app",
+              "vulnerable-by-design"
             ]
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -734,7 +736,7 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2026-04-16T22:11:11Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "madhuakula",
             "repo": "kubernetes-goat",
             "stars": 5961,
@@ -1159,7 +1161,7 @@
             "open_issues": 5,
             "owner": "erev0s",
             "repo": "VAmPI",
-            "stars": 1353,
+            "stars": 1354,
             "topics": [
               "api",
               "api-rest",
@@ -1206,7 +1208,7 @@
             "open_issues": 18,
             "owner": "Checkmarx",
             "repo": "capital",
-            "stars": 338,
+            "stars": 339,
             "topics": [
               "apisecurity",
               "ctf",
@@ -1262,7 +1264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-20T23:07:05.124Z",
+    "last_updated": "2026-11-21T22:11:33.572Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of VULNERABLE APPS and SYSTEMS which can be used as PENETRATION TESTING PRACTICE LAB.",
