@@ -19,7 +19,7 @@
             "open_issues": 5,
             "owner": "juice-shop",
             "repo": "juice-shop",
-            "stars": 14516,
+            "stars": 14530,
             "topics": [
               "24pullrequests",
               "application-security",
@@ -55,7 +55,7 @@
             "open_issues": 43,
             "owner": "WebGoat",
             "repo": "WebGoat",
-            "stars": 9494,
+            "stars": 9496,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -76,7 +76,7 @@
             "open_issues": 33,
             "owner": "Audi-1",
             "repo": "sqli-labs",
-            "stars": 5879,
+            "stars": 5878,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -147,7 +147,7 @@
             "open_issues": 1,
             "owner": "webpwnized",
             "repo": "mutillidae",
-            "stars": 1537,
+            "stars": 1535,
             "topics": [
               "10",
               "application",
@@ -232,7 +232,7 @@
             "open_issues": 5,
             "owner": "Yavuzlar",
             "repo": "VulnLab",
-            "stars": 525,
+            "stars": 526,
             "topics": [
               "web-security",
               "web-security-lab"
@@ -507,7 +507,7 @@
             "id": 1118475908,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T21:59:06Z",
+            "last_commit": "2026-11-23T17:00:45Z",
             "open_issues": 13,
             "owner": "kOaDT",
             "repo": "oss-oopssec-store",
@@ -712,7 +712,7 @@
             "open_issues": 436,
             "owner": "CTFd",
             "repo": "CTFd",
-            "stars": 6920,
+            "stars": 6922,
             "topics": [
               "ctf",
               "ctfd",
@@ -739,7 +739,7 @@
             "open_issues": 28,
             "owner": "madhuakula",
             "repo": "kubernetes-goat",
-            "stars": 5962,
+            "stars": 5964,
             "topics": [
               "blueteam",
               "cloud-native",
@@ -966,7 +966,7 @@
             "open_issues": 259,
             "owner": "OWASP",
             "repo": "mastg",
-            "stars": 13368,
+            "stars": 13373,
             "topics": [
               "android",
               "android-application",
@@ -1135,7 +1135,7 @@
             "open_issues": 38,
             "owner": "OWASP",
             "repo": "crAPI",
-            "stars": 1641,
+            "stars": 1644,
             "topics": [
               "api",
               "apisecurity",
@@ -1161,7 +1161,7 @@
             "open_issues": 5,
             "owner": "erev0s",
             "repo": "VAmPI",
-            "stars": 1354,
+            "stars": 1355,
             "topics": [
               "api",
               "api-rest",
@@ -1264,7 +1264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T22:29:19.125Z",
+    "last_updated": "2026-11-24T03:20:44.769Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of VULNERABLE APPS and SYSTEMS which can be used as PENETRATION TESTING PRACTICE LAB.",
