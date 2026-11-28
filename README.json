@@ -15,11 +15,11 @@
             "id": 24233689,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:56:30Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-28T22:27:40Z",
+            "open_issues": 4,
             "owner": "juice-shop",
             "repo": "juice-shop",
-            "stars": 14569,
+            "stars": 14575,
             "topics": [
               "24pullrequests",
               "application-security",
@@ -52,10 +52,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T14:03:55Z",
-            "open_issues": 44,
+            "open_issues": 45,
             "owner": "WebGoat",
             "repo": "WebGoat",
-            "stars": 9506,
+            "stars": 9504,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -97,7 +97,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3802,
+            "stars": 3803,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -739,7 +739,7 @@
             "open_issues": 28,
             "owner": "madhuakula",
             "repo": "kubernetes-goat",
-            "stars": 5966,
+            "stars": 5965,
             "topics": [
               "blueteam",
               "cloud-native",
@@ -1264,7 +1264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:33:35.413Z",
+    "last_updated": "2026-11-28T22:49:03.240Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of VULNERABLE APPS and SYSTEMS which can be used as PENETRATION TESTING PRACTICE LAB.",
