@@ -15,11 +15,11 @@
             "id": 24233689,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T14:52:03Z",
+            "last_commit": "2026-11-27T23:56:30Z",
             "open_issues": 5,
             "owner": "juice-shop",
             "repo": "juice-shop",
-            "stars": 14563,
+            "stars": 14569,
             "topics": [
               "24pullrequests",
               "application-security",
@@ -51,11 +51,11 @@
             "id": 31771754,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T09:55:42Z",
-            "open_issues": 43,
+            "last_commit": "2026-11-27T14:03:55Z",
+            "open_issues": 44,
             "owner": "WebGoat",
             "repo": "WebGoat",
-            "stars": 9503,
+            "stars": 9506,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -97,7 +97,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3800,
+            "stars": 3802,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -298,7 +298,7 @@
             "open_issues": 2,
             "owner": "tegal1337",
             "repo": "0l4bs",
-            "stars": 357,
+            "stars": 358,
             "topics": [
               "bugbounty",
               "labs",
@@ -712,7 +712,7 @@
             "open_issues": 438,
             "owner": "CTFd",
             "repo": "CTFd",
-            "stars": 6931,
+            "stars": 6933,
             "topics": [
               "ctf",
               "ctfd",
@@ -963,10 +963,10 @@
             "language": "Python",
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-11-24T10:50:23Z",
-            "open_issues": 259,
+            "open_issues": 260,
             "owner": "OWASP",
             "repo": "mastg",
-            "stars": 13377,
+            "stars": 13380,
             "topics": [
               "android",
               "android-application",
@@ -1132,10 +1132,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-09T20:31:58Z",
-            "open_issues": 38,
+            "open_issues": 37,
             "owner": "OWASP",
             "repo": "crAPI",
-            "stars": 1647,
+            "stars": 1648,
             "topics": [
               "api",
               "apisecurity",
@@ -1161,7 +1161,7 @@
             "open_issues": 5,
             "owner": "erev0s",
             "repo": "VAmPI",
-            "stars": 1356,
+            "stars": 1357,
             "topics": [
               "api",
               "api-rest",
@@ -1264,7 +1264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T01:01:34.089Z",
+    "last_updated": "2026-11-28T00:33:35.413Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of VULNERABLE APPS and SYSTEMS which can be used as PENETRATION TESTING PRACTICE LAB.",
@@ -1276,7 +1276,7 @@
       "open_issues": 5,
       "owner": "kaiiyer",
       "repo": "awesome-vulnerable",
-      "stars": 1435,
+      "stars": 1436,
       "topics": [
         "awesome",
         "awesome-list",
