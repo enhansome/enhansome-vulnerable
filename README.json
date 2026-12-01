@@ -15,11 +15,11 @@
             "id": 24233689,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:27:40Z",
+            "last_commit": "2026-11-30T12:41:35Z",
             "open_issues": 4,
             "owner": "juice-shop",
             "repo": "juice-shop",
-            "stars": 14581,
+            "stars": 14597,
             "topics": [
               "24pullrequests",
               "application-security",
@@ -55,7 +55,7 @@
             "open_issues": 46,
             "owner": "WebGoat",
             "repo": "WebGoat",
-            "stars": 9505,
+            "stars": 9504,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -76,7 +76,7 @@
             "open_issues": 33,
             "owner": "Audi-1",
             "repo": "sqli-labs",
-            "stars": 5880,
+            "stars": 5881,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -97,7 +97,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3806,
+            "stars": 3808,
             "topics": []
           },
           "first_seen": "2026-08-29T00:59:00.811Z"
@@ -147,7 +147,7 @@
             "open_issues": 1,
             "owner": "webpwnized",
             "repo": "mutillidae",
-            "stars": 1536,
+            "stars": 1535,
             "topics": [
               "10",
               "application",
@@ -298,7 +298,7 @@
             "open_issues": 2,
             "owner": "tegal1337",
             "repo": "0l4bs",
-            "stars": 358,
+            "stars": 359,
             "topics": [
               "bugbounty",
               "labs",
@@ -508,7 +508,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-29T08:22:30Z",
-            "open_issues": 13,
+            "open_issues": 15,
             "owner": "kOaDT",
             "repo": "oss-oopssec-store",
             "stars": 62,
@@ -739,7 +739,7 @@
             "open_issues": 28,
             "owner": "madhuakula",
             "repo": "kubernetes-goat",
-            "stars": 5968,
+            "stars": 5969,
             "topics": [
               "blueteam",
               "cloud-native",
@@ -962,11 +962,11 @@
             "id": 69648386,
             "language": "Python",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-24T10:50:23Z",
-            "open_issues": 260,
+            "last_commit": "2026-11-30T11:49:16Z",
+            "open_issues": 261,
             "owner": "OWASP",
             "repo": "mastg",
-            "stars": 13380,
+            "stars": 13386,
             "topics": [
               "android",
               "android-application",
@@ -1135,7 +1135,7 @@
             "open_issues": 37,
             "owner": "OWASP",
             "repo": "crAPI",
-            "stars": 1652,
+            "stars": 1655,
             "topics": [
               "api",
               "apisecurity",
@@ -1161,7 +1161,7 @@
             "open_issues": 5,
             "owner": "erev0s",
             "repo": "VAmPI",
-            "stars": 1359,
+            "stars": 1362,
             "topics": [
               "api",
               "api-rest",
@@ -1264,7 +1264,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:10:07.195Z",
+    "last_updated": "2026-12-01T07:45:01.511Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of VULNERABLE APPS and SYSTEMS which can be used as PENETRATION TESTING PRACTICE LAB.",
